@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oussema Mekki · Mechatronics engineer</title>
+<meta name="description" content="Portfolio of Oussema Mekki, final-year mechatronics engineer: rehabilitation exoskeleton, IoT greenhouse, PLC automation, MES, FEA, control, ERP, machine learning and embedded systems.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oussema Mekki · Mechatronics engineer">
+<meta property="og:description" content="Interactive 3D portfolio: rehabilitation exoskeleton, hackathon-winning locust harvester, IoT, PLC automation, FEA, control, ERP and machine learning.">
+<meta property="og:url" content="https://oussemamekki01.github.io/">
+<meta property="og:image" content="https://oussemamekki01.github.io/assets/img/preview/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css?v=5">
+<script type="importmap">
+{ "imports": {
+  "three": "./assets/vendor/three/three.module.js",
+  "three/addons/": "./assets/vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+
+<a class="skip" href="#rehabra-intro">Skip to projects</a>
+
+<!-- boot screen while the 3D models load -->
+<div id="boot" aria-hidden="true">
+  <div class="boot-in">
+    <p class="boot-name">OUSSEMA MEKKI</p>
+    <div class="boot-bar"><i></i></div>
+    <p class="boot-log"><span id="boot-txt">Loading 3D models</span> <b id="boot-pct">0%</b></p>
+  </div>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#top"><i></i>Oussema Mekki</a>
+  <nav aria-label="Main">
+    <a href="#rehabra-intro">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <button class="snd" type="button" aria-pressed="false" id="snd"><i><b></b><b></b><b></b><b></b></i><span>Sound off</span></button>
+  </nav>
+</header>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="callouts" aria-hidden="true"><svg id="leaders"></svg></div>
+<div id="spot" aria-hidden="true"></div>
+
+<!-- live position readout -->
+<div class="hud" aria-hidden="true">
+  <span class="hud-no" id="hud-no">00</span>
+  <span class="hud-name" id="hud-name">Portfolio</span>
+  <span class="hud-bar"><i id="hud-fill"></i></span>
+</div>
+
+<nav class="rail" aria-label="Project index">
+  <ol>
+    <li><a href="#rehabra-intro" data-for="rehabra"><b>01</b><span>REHABRA exoskeleton</span></a></li>
+    <li><a href="#hackathon" data-for="hackathon"><b>02</b><span>Hackathon winner</span></a></li>
+    <li><a href="#greenhouse" data-for="greenhouse"><b>03</b><span>Smart greenhouse</span></a></li>
+    <li><a href="#warehouse" data-for="warehouse"><b>04</b><span>Automated warehouse</span></a></li>
+    <li><a href="#mes" data-for="mes"><b>05</b><span>Mini MES</span></a></li>
+    <li><a href="#fea" data-for="fea"><b>06</b><span>Thermal FEA</span></a></li>
+    <li><a href="#antenna" data-for="antenna"><b>07</b><span>Antenna control</span></a></li>
+    <li><a href="#sap" data-for="sap"><b>08</b><span>SAP S/4HANA</span></a></li>
+    <li><a href="#ml" data-for="ml"><b>09</b><span>Defect classification</span></a></li>
+    <li><a href="#jig" data-for="jig"><b>10</b><span>Welding positioner</span></a></li>
+    <li><a href="#more" data-for="more"><b>11</b><span>Embedded &amp; robotics</span></a></li>
+  </ol>
+</nav>
+
+<main id="top">
+
+<!-- ================================================================ 01 REHABRA -->
+<section class="story" id="rehabra" data-scene="exo" data-name="REHABRA exoskeleton" data-no="01">
+
+  <div class="step hero">
+    <div class="hero-text">
+      <p class="hero-role" data-type>Final-year mechatronics engineer · ESPRIT</p>
+      <h1 data-scramble>Oussema<br>Mekki</h1>
+      <p class="lede">I build machines end to end: the mechanism, the electronics, the embedded code and the software people use to run them.</p>
+      <div class="hero-meta">
+        <span><b data-count="13">0</b> projects</span>
+        <span><b data-count="10">0</b> live 3D models</span>
+        <span><b data-count="5">0</b> engineering fields</span>
+      </div>
+      <p class="scroll-hint">Scroll to assemble the exoskeleton</p>
+    </div>
+    <div class="hud-corners" aria-hidden="true"></div>
+  </div>
+
+  <div class="step intro" id="rehabra-intro" data-fx="emg">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">01</div>
+      <p class="kicker">Flagship project · 2025–2026</p>
+      <h2 class="title-xl" data-scramble>REHABRA</h2>
+      <p class="intro-sub">An upper-limb rehabilitation exoskeleton that reads the patient’s muscles and helps them move.</p>
+      <ul class="chips"><li>SolidWorks</li><li>HyperMesh</li><li>MATLAB</li><li>Proteus</li><li>Arduino Mega</li><li>ESP32</li><li>Python DSP</li><li>Angular 18</li></ul>
+      <div class="stats">
+        <div><b data-count="6">0</b><span>NEMA 17 actuators</span></div>
+        <div><b data-count="1" data-suffix=" kHz">0</b><span>EMG sampling</span></div>
+        <div><b data-count="67.5" data-dec="1" data-suffix="%">0</b><span>human workspace covered</span></div>
+        <div><b data-count="3300" data-suffix=" TND">0</b><span>target cost</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="The problem">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>01 of 13</dd></div>
+        <div><dt>Year</dt><dd>2025–2026, CDIO</dd></div>
+        <div><dt>Team</dt><dd>6 students, “Synexis”</dd></div>
+      </dl>
+      <h2>Rehab that patients can access</h2>
+      <p>Clinical exoskeletons cost a fortune. We built one locally.</p>
+      <div class="compare">
+        <div><span>Clinical devices</span><i style="--w:100%"></i><b>€20k–70k</b></div>
+        <div><span>REHABRA</span><i class="hot" style="--w:6%"></i><b>3,300 TND</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Structure">
+      <h3>A frame you can take apart</h3>
+      <p>Modular 3D-printed PLA on aluminium rods. Broken part? Reprint it.</p>
+      <div class="tiles">
+        <div><b>≤ 7<small> kg</small></b><span>target weight</span></div>
+        <div><b>0–140<small>°</small></b><span>shoulder</span></div>
+        <div><b>0–140<small>°</small></b><span>elbow</span></div>
+        <div><b>PLA<small>+GF</small></b><span>fiberglass reinforced</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Actuation">
+      <h3>Torque where the arm needs it</h3>
+      <div class="formula"><span class="num">τ = 5 kg × 9.81 × 0.4 m ≈ 19.6 N·m</span> → designed for 50% assist</div>
+      <div class="gearbox">
+        <svg viewBox="0 0 270 120" aria-hidden="true">
+          <g class="g-sun"><circle cx="70" cy="60" r="22"/><g class="teeth" style="--n:12"></g></g>
+          <g class="g-ring"><circle cx="70" cy="60" r="52" class="ringc"/></g>
+          <g class="g-planets"><circle cx="70" cy="23" r="13"/><circle cx="102" cy="78" r="13"/><circle cx="38" cy="78" r="13"/></g>
+          <text x="140" y="45">5 : 1</text><text x="140" y="70" class="s">planetary</text><text x="140" y="92" class="s">0.36° / step</text>
+        </svg>
+      </div>
+      <div class="tiles three">
+        <div><b data-count="6">0</b><span>NEMA 17 steppers</span></div>
+        <div><b>5:1</b><span>planetary gearbox</span></div>
+        <div><b>0.36<small>°</small></b><span>output resolution</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Ergonomics">
+      <h3>Fits different bodies</h3>
+      <p>Sliding arm length and adaptive shoulder joints keep the axes aligned with yours.</p>
+      <svg class="adjust" viewBox="0 0 260 90" aria-hidden="true">
+        <rect x="10" y="38" width="240" height="14" rx="3" class="rail"/>
+        <g class="slide"><rect x="80" y="30" width="46" height="30" rx="4"/><circle cx="103" cy="45" r="5"/></g>
+        <line x1="20" y1="76" x2="240" y2="76" class="dim"/><text x="110" y="88">adjustable length</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Elbow and forearm">
+      <h3>Driven elbow, resting hand</h3>
+      <p>A geared elbow actuator, pinned forearm links and a wrist grip.</p>
+      <svg class="elbow" viewBox="0 0 270 130" aria-hidden="true">
+        <path d="M30 110 A90 90 0 0 1 120 20" class="arc"/>
+        <line x1="30" y1="110" x2="150" y2="110" class="upper"/>
+        <g class="fore"><line x1="30" y1="110" x2="140" y2="110"/><circle cx="140" cy="110" r="7"/></g>
+        <circle cx="30" cy="110" r="9" class="joint"/>
+        <text x="160" y="40" class="big">0–140°</text><text x="160" y="58">flexion</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Electronics">
+      <h3>Two controllers, one harness</h3>
+      <div class="arch">
+        <div class="node">Arduino Mega<small>motors + sensors</small></div>
+        <div class="link"><span>UART</span></div>
+        <div class="node">ESP32<small>Wi-Fi + REST</small></div>
+      </div>
+      <div class="rails"><span><b>12 V</b>motors</span><span><b>5 V</b>logic</span><span><b>3.3 V</b>ESP32, IMU</span><span><b>±5 V</b>EMG</span></div>
+      <div class="tiles three">
+        <div><b data-count="132" data-suffix=" W">0</b><span>power budget</span></div>
+        <div><b>4</b><span>sensor types</span></div>
+        <div><b>6</b><span>motor drivers</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- sensors get their own console -->
+  <div class="step breakout" data-dim>
+    <div class="console" data-console>
+      <div class="con-head">
+        <div>
+          <p class="kicker">Sensing</p>
+          <h3 class="sc-title">What the exoskeleton feels</h3>
+          <p class="muted">Pick a sensor.</p>
+        </div>
+        <div class="con-tabs" role="tablist" aria-label="Sensors">
+          <button role="tab" aria-selected="true" aria-controls="sen-emg" id="tab-emg"><i></i>EMG</button>
+          <button role="tab" aria-selected="false" aria-controls="sen-imu" id="tab-imu"><i></i>IMU</button>
+          <button role="tab" aria-selected="false" aria-controls="sen-opt" id="tab-opt"><i></i>Optical encoder</button>
+          <button role="tab" aria-selected="false" aria-controls="sen-rot" id="tab-rot"><i></i>Rotary encoder</button>
+          <button role="tab" aria-selected="false" aria-controls="sen-wir" id="tab-wir"><i></i>Wiring</button>
+        </div>
+      </div>
+
+      <div class="con-body" role="tabpanel" id="sen-emg" aria-labelledby="tab-emg">
+        <div class="con-vis">
+          <div class="ba" data-ba>
+            <div class="ba-top"><span class="ba-tag">Before: raw ADC</span></div>
+            <img class="ba-before" src="assets/img/emg-raw-flex.png" alt="Raw EMG from the Arduino serial plotter during a contraction" data-rest="assets/img/emg-raw-rest.png" data-flex="assets/img/emg-raw-flex.png">
+            <div class="ba-after"><img src="assets/img/emg-filt-flex.png" alt="Filtered EMG and RMS envelope in Python during a contraction" data-rest="assets/img/emg-filt-rest.png" data-flex="assets/img/emg-filt-flex.png"><span class="ba-tag r">After: filtered + RMS</span></div>
+            <i class="ba-handle" aria-hidden="true"></i>
+            <input type="range" min="0" max="100" value="50" aria-label="Compare raw and filtered EMG">
+          </div>
+          <div class="seg" role="group" aria-label="Muscle state">
+            <button aria-pressed="false" data-state="rest">At rest</button>
+            <button aria-pressed="true" data-state="flex">Contraction</button>
+          </div>
+        </div>
+        <div class="con-info">
+          <h4>Electromyography</h4>
+          <p>Drag to compare. Noisy raw ADC in, a clean contraction signal out.</p>
+          <ul class="specs">
+            <li><span>Front end</span><b>OpenEMG v2, Ag/AgCl electrodes (IN+, IN−, REF)</b></li>
+            <li><span>Sampling</span><b class="num">1 kHz, 10-bit ADC, Timer1</b></li>
+            <li><span>Filters</span><b>HP 20 Hz, notch 50 Hz, LP, 200 ms RMS</b></li>
+            <li><span>Placement</span><b>deltoid, biceps, triceps, forearm groups</b></li>
+          </ul>
+          <p class="fine">Captures from the project report: serial plotter (raw) and the Python display (filtered).</p>
+        </div>
+      </div>
+
+      <div class="con-body" role="tabpanel" id="sen-imu" aria-labelledby="tab-imu" hidden>
+        <div class="con-vis"><canvas class="sen-cv" data-sensor="imu" aria-label="Animated orientation of the arm segment with accelerometer and gyroscope traces"></canvas></div>
+        <div class="con-info">
+          <h4>Inertial measurement unit</h4>
+          <p>Orientation and motion of the arm segments, in real time.</p>
+          <ul class="specs">
+            <li><span>Axes</span><b>3-axis accelerometer + 3-axis gyroscope</b></li>
+            <li><span>Output</span><b>acceleration (g), angular rate (°/s), roll / pitch / yaw</b></li>
+            <li><span>Ranges</span><b class="num">±2 to ±8 g, ±250 to ±2000 °/s</b></li>
+            <li><span>Bus</span><b class="num">I2C (SDA / SCL), 3.3 V, 100–1000 Hz</b></li>
+          </ul>
+          <p class="fine">Animated signals are illustrative.</p>
+        </div>
+      </div>
+
+      <div class="con-body" role="tabpanel" id="sen-opt" aria-labelledby="tab-opt" hidden>
+        <div class="con-vis"><canvas class="sen-cv" data-sensor="optical" aria-label="Animated slotted wheel interrupting a light beam and the resulting A and B pulses"></canvas></div>
+        <div class="con-info">
+          <h4>Optical encoder, custom wheel</h4>
+          <p>Our own slotted wheel on the joint shaft: each slot cuts a light beam.</p>
+          <ul class="specs">
+            <li><span>Type</span><b>incremental optical, A / B channels</b></li>
+            <li><span>Interface</span><b class="num">digital GPIO, 5 V</b></li>
+            <li><span>Why custom</span><b>stable readings, no error from direct mechanical coupling</b></li>
+            <li><span>Role</span><b>precise joint angle feedback for the control loop</b></li>
+          </ul>
+          <p class="fine">Animated signals are illustrative.</p>
+        </div>
+      </div>
+
+      <div class="con-body" role="tabpanel" id="sen-rot" aria-labelledby="tab-rot" hidden>
+        <div class="con-vis"><canvas class="sen-cv" data-sensor="rotary" aria-label="Animated rotary encoder with quadrature pulses showing direction"></canvas></div>
+        <div class="con-info">
+          <h4>Rotary encoder, incremental</h4>
+          <p>Two pulses 90° apart: the one that leads gives the direction.</p>
+          <ul class="specs">
+            <li><span>Signals</span><b>A / B quadrature, optional push button</b></li>
+            <li><span>Interface</span><b class="num">digital GPIO, 3.3–5 V</b></li>
+            <li><span>Resolution</span><b class="num">typically 20–600 pulses per turn</b></li>
+            <li><span>Role</span><b>movement detection and joint angle tracking</b></li>
+          </ul>
+          <p class="fine">Animated signals are illustrative.</p>
+        </div>
+      </div>
+
+      <div class="con-body" role="tabpanel" id="sen-wir" aria-labelledby="tab-wir" hidden>
+        <div class="con-vis"><div class="window"><div class="win-bar"><i></i><i></i><i></i><span>REHABRA · general wiring architecture</span></div><img src="assets/img/exo-wiring.jpg" alt="Wiring diagram: Arduino Mega, ESP32, six stepper drivers and motors, sensors and power" loading="lazy"></div></div>
+        <div class="con-info">
+          <h4>Everything connected</h4>
+          <p>Controllers, six drivers and motors, sensors and power rails.</p>
+          <ul class="specs">
+            <li><span>12 V</span><b>six NEMA 17 steppers</b></li>
+            <li><span>5 V</span><b>Arduino Mega, encoders, sensors</b></li>
+            <li><span>3.3 V</span><b>ESP32 and I2C devices (IMU)</b></li>
+            <li><span>±5 V</span><b>EMG signal conditioning</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel wide" data-label="Signal processing">
+      <h3>From a muscle twitch to a motor command</h3>
+      <div class="flow">
+        <div><b>1 kHz</b><span>sample</span></div>
+        <div><b>HP 20 Hz</b><span>drift out</span></div>
+        <div><b>50 Hz</b><span>notch</span></div>
+        <div><b>RMS</b><span>200 ms</span></div>
+        <div><b>25%</b><span>threshold</span></div>
+        <div class="end"><b>Move</b><span>assist</span></div>
+      </div>
+      <canvas class="mini-scope" data-scope aria-label="Animated noisy EMG signal and its smooth RMS envelope"></canvas>
+      <p class="muted">Python, two threads: acquisition never blocks the display. Fatigue tracked by median frequency.</p>
+    </div>
+  </div>
+
+  <!-- the app gets its own full-width space -->
+  <div class="step breakout" data-dim>
+    <div class="showcase" data-showcase>
+      <div class="sc-text">
+        <p class="kicker">Interface</p>
+        <h3 class="sc-title">The therapist’s app</h3>
+        <p>Angular 18. The ESP32 is its own Wi-Fi hotspot: no router needed.</p>
+        <div class="sc-tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-i="0"><b>Dashboard</b><span>live EMG, joint angle, assistance, battery</span></button>
+          <button role="tab" aria-selected="false" data-i="1"><b>Control</b><span>flex, extend, emergency stop, calibrate</span></button>
+          <button role="tab" aria-selected="false" data-i="2"><b>Therapy</b><span>exercise programs, reps, angle limit, speed</span></button>
+          <button role="tab" aria-selected="false" data-i="3"><b>Analysis</b><span>EMG and angle history, session summary</span></button>
+        </div>
+      </div>
+      <div class="device-wrap">
+        <div class="device">
+          <div class="screen">
+            <img src="assets/img/app-dashboard.jpg" alt="Dashboard page with EMG level, joint angle, assistance and battery" class="on">
+            <img src="assets/img/app-control.jpg" alt="Control page with flex, extend, emergency stop and calibrate buttons" loading="lazy">
+            <img src="assets/img/app-therapy.jpg" alt="Therapy page with exercise programs and session parameters" loading="lazy">
+            <img src="assets/img/app-analysis.jpg" alt="Analysis page with EMG and joint angle charts and a session summary" loading="lazy">
+            <span class="scan"></span>
+          </div>
+        </div>
+        <span class="float f1">ESP32 Wi-Fi access point</span>
+        <span class="float f2">REST polling every 200 ms</span>
+        <span class="float f3">AUTO · THERAPY · ANALYSIS</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Validation">
+      <h3>Checked before printing</h3>
+      <p>Stress and deformation at 50 N and 100 N, with and without fiberglass.</p>
+      <div class="ring-stat">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="trk"/><circle cx="60" cy="60" r="50" class="val" style="--p:.675"/></svg>
+        <div><b data-count="67.5" data-dec="1" data-suffix="%">0</b><span>of the arm’s workspace reachable (MATLAB)</span></div>
+      </div>
+      <div class="pair">
+        <img src="assets/img/exo-cad.jpg" alt="CAD assembly of the exoskeleton" loading="lazy">
+        <img src="assets/img/exo-mannequin.jpg" alt="Exoskeleton CAD mounted on a mannequin" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <div class="step breakout" data-dim>
+    <div class="reality">
+      <p class="kicker">From CAD to reality</p>
+      <h3 class="sc-title">Then we built it</h3>
+      <p class="muted">Printed, wired, programmed, worn.</p>
+      <div class="gallery">
+        <figure class="g-tall"><img src="assets/img/exo-bench.jpg" alt="The assembled exoskeleton and control box on a desk" loading="lazy"><figcaption>Bench assembly</figcaption></figure>
+        <figure class="g-tall"><img src="assets/img/exo-electronics.jpg" alt="Control box with Arduino Mega, ESP32 and stepper drivers" loading="lazy"><figcaption>Control box: Mega, ESP32, drivers</figcaption></figure>
+        <figure class="g-tall"><img src="assets/img/exo-emg.jpg" alt="Live filtered EMG and RMS plot on a laptop while the forearm contracts" loading="lazy"><figcaption>Live EMG and RMS envelope</figcaption></figure>
+        <figure class="g-wide"><img src="assets/img/exo-fitting.jpg" alt="Team fitting the exoskeleton on a wearer with EMG electrodes" loading="lazy"><figcaption>Fitting and final validation</figcaption></figure>
+        <figure class="g-wide"><img src="assets/img/exo-team.jpg" alt="The Synexis team holding the finished exoskeleton" loading="lazy"><figcaption>Team Synexis with the finished prototype</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker alt" aria-hidden="true"><div><span>1st place</span><span>Hackathon 2025</span><span>Electromechanical Green Thinking</span><span>Acrididea</span><span>1st place</span><span>Hackathon 2025</span><span>Electromechanical Green Thinking</span><span>Acrididea</span></div></div>
+
+<!-- ================================================================ 02 HACKATHON -->
+<section class="story" id="hackathon" data-scene="locust" data-name="Hackathon winner" data-no="02">
+  <div class="step intro" data-fx="swarm">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">02</div>
+      <p class="kicker">Hackathon · team · 1st place</p>
+      <h2 class="title-xl" data-scramble>Locust harvest</h2>
+      <p class="intro-sub">A collection system for an insect-protein farm. We won.</p>
+      <ul class="chips"><li>Electromechanical Green Thinking</li><li>ESPRIT</li><li>Acrididea</li></ul>
+      <div class="stats">
+        <div><b data-count="1">0</b><span>place</span></div>
+        <div><b data-count="1400">0</b><span>TND prize</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel award" data-label="Result">
+      <div class="trophy" aria-hidden="true">
+        <svg viewBox="0 0 120 140"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8fbff"/><stop offset=".5" stop-color="#3ee6ff"/><stop offset="1" stop-color="#4d7cff"/></linearGradient></defs>
+          <path class="t-cup" d="M30 14h60v26c0 22-13 38-30 38S30 62 30 40z"/>
+          <path class="t-ear" d="M30 22H14c0 18 8 28 18 30M90 22h16c0 18-8 28-18 30"/>
+          <path class="t-stem" d="M52 78h16v20H52zM38 98h44v12H38z"/>
+          <text x="60" y="50" text-anchor="middle">1</text>
+        </svg>
+        <i class="ray"></i><i class="ray"></i><i class="ray"></i>
+      </div>
+      <h2>Winner team</h2>
+      <p class="award-sub">Hackathon 2025 · Electromechanical Green Thinking</p>
+      <div class="tiles three">
+        <div><b>1st</b><span>place</span></div>
+        <div><b>1 400</b><span>TND</span></div>
+        <div><b>03</b><span>team</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Brief">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>02 of 13</dd></div>
+        <div><dt>Client</dt><dd>Acrididea, Tunisian locust farm</dd></div>
+        <div><dt>Our module</dt><dd>Module 03: collection system</dd></div>
+        <div><dt>Team</dt><dd>Team 03</dd></div>
+      </dl>
+      <h3>Insect protein, harvested by machine</h3>
+      <p>Get the locusts out of the cages and into one bin, without hands.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Collection">
+      <h3>Cage to bin</h3>
+      <div class="flow">
+        <div><b>Cage</b><span>rearing</span></div>
+        <div><b>Gate</b><span>opens</span></div>
+        <div><b>Hopper</b><span>vibrates</span></div>
+        <div><b>Belt</b><span>carries</span></div>
+        <div class="end"><b>Bin</b><span>collected</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="On stage">
+      <div class="hack-gal">
+        <figure><img src="assets/img/hack-team.jpg" alt="Team 03 on stage holding the 1,400 TND prize cheque and the Hackathon 2025 winner trophy" loading="lazy"><figcaption>Team 03 with the prize</figcaption></figure>
+        <figure><img src="assets/img/hack-trophy.jpg" alt="Receiving the Hackathon 2025 winner team trophy" loading="lazy"><figcaption>Winner trophy</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Smart greenhouse</span><span>ESP32</span><span>MQTT over TLS</span><span>Node-RED</span><span>Smart greenhouse</span><span>ESP32</span><span>MQTT over TLS</span><span>Node-RED</span></div></div>
+
+<!-- ================================================================ 02 GREENHOUSE -->
+<section class="story" id="greenhouse" data-scene="greenhouse" data-name="Smart greenhouse" data-no="03">
+  <div class="step intro" data-fx="mqtt">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">03</div>
+      <p class="kicker">IoT · 2026–2027 · solo</p>
+      <h2 class="title-xl" data-scramble>Smart greenhouse</h2>
+      <p class="intro-sub">Waters and ventilates itself, talks MQTT over TLS, and texts its owner when something goes wrong.</p>
+      <ul class="chips"><li>ESP32</li><li>MQTT / TLS 8883</li><li>Node-RED Dashboard 2</li><li>Vue.js</li><li>Leaflet</li><li>Open-Meteo</li><li>Google Home</li></ul>
+      <div class="stats">
+        <div><b data-count="3">0</b><span>sensors, 3 actuators</span></div>
+        <div><b data-count="5">0</b><span>MQTT topics</span></div>
+        <div><b data-count="13">0</b><span>cities of live weather</span></div>
+        <div><b data-count="2">0</b><span>alert levels</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Overview">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>03 of 13</dd></div>
+        <div><dt>Year</dt><dd>2026–2027</dd></div>
+        <div><dt>Team</dt><dd>Solo, real ESP32 + sensors</dd></div>
+      </dl>
+      <h2>A greenhouse that looks after itself</h2>
+      <div class="journey"><span>Wokwi sim</span><span>v1, 12 parts</span><span>v2, focused</span><span class="on">Real hardware</span></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Sensing">
+      <h3>Three senses, three muscles</h3>
+      <div class="icons">
+        <div><svg viewBox="0 0 24 24"><path d="M12 3v11a4 4 0 1 0 2 0V3a1 1 0 0 0-2 0z"/></svg><b>DHT22</b><span>air temp, humidity</span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M5 20c2-6 12-6 14 0M12 4v10M9 7l3-3 3 3"/></svg><b>Soil probe</b><span>moisture</span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M4 8h16M7 8v10h10V8M9 4l3 2 3-2"/></svg><b>HC-SR04</b><span>tank level</span></div>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 5v7l4 3"/></svg><b>Pump</b><span>relay</span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M3 12 12 4l9 8M6 10v10h12V10"/></svg><b>Roof window</b><span>servo</span></div>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><b>Alarm</b><span>red LED</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="On-device rules">
+      <h3>The rules live on the device</h3>
+      <p>Network down? The plants are still safe.</p>
+      <div class="hyst" aria-label="Pump hysteresis: on below 30 percent, off at 60 percent">
+        <div class="hyst-bar"><i class="z-on"></i><i class="z-hold"></i><i class="z-off"></i><em class="hyst-dot"></em></div>
+        <div class="hyst-lbl"><span>0%</span><span>pump ON &lt; 30%</span><span>hold</span><span>OFF ≥ 60%</span><span>100%</span></div>
+      </div>
+      <div class="chipline"><span>tank empty → pump locked</span><span>60 s max per cycle</span></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Ventilation">
+      <h3>Opens a window when it gets hot</h3>
+      <div class="thermo">
+        <div class="t-bar"><i class="t-fill"></i></div>
+        <div class="t-marks"><span style="--x:30%">27 °C<br>half open</span><span style="--x:45%">30 °C<br>fully open</span><span style="--x:90%" class="hot">40 °C<br>alarm</span></div>
+      </div>
+      <p class="muted">Manual mode: the dashboard or Google Home takes over.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel wide" data-label="MQTT">
+      <h3>Everything goes through the broker</h3>
+      <div class="bus">
+        <div class="bn">ESP32</div>
+        <div class="bl"><span>sensors · actuators · status</span><i></i><span class="back">cmd · config</span><i class="r"></i></div>
+        <div class="bn hub">Broker<small>TLS 8883</small></div>
+        <div class="bl"><span>state</span><i></i><span class="back">buttons</span><i class="r"></i></div>
+        <div class="bn">Node-RED</div>
+      </div>
+      <div class="chipline"><span>retained config</span><span>last will: “offline”</span><span>one account per client</span></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Dashboard and alerts">
+      <h3>Dashboard, alerts and voice</h3>
+      <div class="tiles">
+        <div><b data-count="13">0</b><span>cities, live weather map</span></div>
+        <div><b>3</b><span>history resolutions</span></div>
+        <div><b>Gmail</b><span>+ ntfy push alerts</span></div>
+        <div><b>Voice</b><span>Google Home</span></div>
+      </div>
+      <p class="muted">Next: verify the TLS certificate, Node-RED on a Raspberry Pi.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker alt" aria-hidden="true"><div><span>Automated warehouse</span><span>Siemens S7-1200</span><span>Ladder</span><span>Factory I/O</span><span>Automated warehouse</span><span>Siemens S7-1200</span><span>Ladder</span><span>Factory I/O</span></div></div>
+
+<!-- ================================================================ 03 WAREHOUSE -->
+<section class="story" id="warehouse" data-scene="warehouse" data-name="Automated warehouse" data-no="04">
+  <div class="step intro" data-fx="ladder">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">04</div>
+      <p class="kicker">Industrial automation · solo</p>
+      <h2 class="title-xl" data-scramble>Automated warehouse</h2>
+      <p class="intro-sub">A stacker crane, a 54-slot rack and a PLC that never loses track of a crate.</p>
+      <ul class="chips"><li>TIA Portal V20</li><li>S7-1200</li><li>Ladder</li><li>HMI</li><li>Factory I/O</li></ul>
+      <div class="stats">
+        <div><b data-count="54">0</b><span>storage slots</span></div>
+        <div><b data-count="6">0</b><span>function blocks</span></div>
+        <div><b data-count="3">0</b><span>HMI user levels</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Overview">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>04 of 13</dd></div>
+        <div><dt>Year</dt><dd>2nd year of engineering</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
+        <div><dt>Tools</dt><dd>TIA Portal V20, S7-1200, Ladder, HMI, Factory I/O</dd></div>
+      </dl>
+      <h2>Automated storage and retrieval</h2>
+      <p>Ladder on an S7-1200, tested on a Factory I/O digital twin.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="In-feed">
+      <h3>Pick-up sequence</h3>
+      <ol class="seq"><li>detect</li><li>drive</li><li>forks in</li><li>lift</li><li>retract</li><li>store</li></ol>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Slot memory">
+      <h3>The rack remembers</h3>
+      <p>54 bits mirror the rack. Watch it find the first free slot.</p>
+      <div class="slots" data-slots aria-label="Animated map of the 54 rack slots"></div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Program">
+      <h3>Structured like production code</h3>
+      <div class="fbs">
+        <span>FB_Mode</span><span>FB_Infeed</span><span>FB_Crane</span><span>FB_Storage</span><span>FB_Outfeed</span><span>FB_Alarms</span>
+      </div>
+      <p class="muted">Modes, interlocks, step sequences, slot table, faults.</p>
+    </div>
+  </div>
+  <div class="step breakout" data-dim>
+    <div class="showcase single">
+      <div class="sc-text">
+        <p class="kicker">HMI and safety</p>
+        <h3 class="sc-title">Who can do what</h3>
+        <ul class="roles">
+          <li><b>Operator</b><span>starts, stops and requests crates</span></li>
+          <li><b>Maintenance</b><span>jog, I/O test, alarm history</span></li>
+          <li><b>Manager</b><span>figures, user management</span></li>
+        </ul>
+        <p class="muted">E-stop cuts all motion. Reset must be acknowledged.</p>
+      </div>
+      <div class="window">
+        <div class="win-bar"><i></i><i></i><i></i><span>Factory I/O · Automated Warehouse</span></div>
+        <img src="assets/img/warehouse-factoryio.jpg" alt="Factory I/O automated warehouse scene with rack, stacker crane and conveyor" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Mini MES</span><span>Arduino</span><span>WinDev 28</span><span>MTBF · MTTR</span><span>Mini MES</span><span>Arduino</span><span>WinDev 28</span><span>MTBF · MTTR</span></div></div>
+
+<!-- ================================================================ 04 MES -->
+<section class="story" id="mes" data-scene="mes" data-name="Mini MES" data-no="05">
+  <div class="step intro" data-fx="kpi">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">05</div>
+      <p class="kicker">Manufacturing execution · 2026–2027 · solo</p>
+      <h2 class="title-xl" data-scramble>Mini MES</h2>
+      <p class="intro-sub">From a sensor edge on the shop floor to MTBF, MTTR and availability on screen.</p>
+      <ul class="chips"><li>Arduino</li><li>Proteus</li><li>WinDev 28 Express</li><li>HFSQL</li><li>Serial COM</li></ul>
+      <div class="stats">
+        <div><b data-count="7">0</b><span>inputs streamed</span></div>
+        <div><b data-count="2" data-suffix=" s">0</b><span>glitch filter</span></div>
+        <div><b data-count="200" data-suffix=" ms">0</b><span>polling cycle</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Overview">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>05 of 13</dd></div>
+        <div><dt>Year</dt><dd>2026–2027, MES course</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
+        <div><dt>Tools</dt><dd>Arduino, Proteus, WinDev 28 Express, HFSQL</dd></div>
+      </dl>
+      <h2>A mini MES, from sensor to KPI</h2>
+      <div class="flow">
+        <div><b>Sensors</b><span>7 inputs</span></div>
+        <div><b>Arduino</b><span>frames</span></div>
+        <div><b>COM</b><span>9600 8N1</span></div>
+        <div><b>WinDev</b><span>events</span></div>
+        <div class="end"><b>KPIs</b><span>HFSQL</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Frame protocol">
+      <h3>Only send what changed</h3>
+      <p>Only changes are sent, plus a refresh every 5 s.</p>
+      <pre class="code" data-typed><code>10000 + level      raw material, 0–100 %
+20000 + temp       20–150 °C
+30000 + bitmask    good | defect | power | pressure | operator</code></pre>
+
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Event logic">
+      <h3>Events, not samples</h3>
+      <p>Edges count parts and open or close stops. Glitches under 2 s are dropped.</p>
+      <svg class="edge" viewBox="0 0 320 70" aria-hidden="true"><path class="sig" d="M0 55 H60 V15 H70 V55 H130 V15 H230 V55 H320"/><text x="58" y="10">glitch &lt; 2 s · ignored</text><text x="150" y="10">stop · logged</text><path class="mark-ok" d="M130 62 H230"/></svg>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Indicators">
+      <h3>Maintenance indicators</h3>
+      <div class="kpis">
+        <div><b>MTTR</b><span>Σ repair / n</span></div>
+        <div><b>MTBF</b><span>(T − Σ repair) / n</span></div>
+        <div><b>A</b><span>MTBF / (MTBF + MTTR)</span></div>
+      </div>
+      <p class="muted">Filtered by stop type and date. Temperature above 70 °C flagged.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker alt" aria-hidden="true"><div><span>Thermal FEA</span><span>HyperMesh</span><span>OptiStruct</span><span>Coupled physics</span><span>Thermal FEA</span><span>HyperMesh</span><span>OptiStruct</span><span>Coupled physics</span></div></div>
+
+<!-- ================================================================ 05 FEA -->
+<section class="story" id="fea" data-scene="fea" data-name="Thermal FEA" data-no="06">
+  <div class="step intro" data-fx="heat">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">06</div>
+      <p class="kicker">Simulation · 4th year · solo</p>
+      <h2 class="title-xl" data-scramble>Heat, then stress</h2>
+      <p class="intro-sub">Three finite-element studies of rising difficulty, from a temperature field to fully coupled thermo-mechanics.</p>
+      <ul class="chips"><li>HyperMesh</li><li>OptiStruct</li><li>HyperWorks 2022</li><li>RBE2 / RBE3</li></ul>
+      <div class="stats">
+        <div><b data-count="3">0</b><span>studies</span></div>
+        <div><b data-count="2">0</b><span>coupling methods</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Overview">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>06 of 13</dd></div>
+        <div><dt>Year</dt><dd>4th year, concurrent engineering</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
+        <div><dt>Tools</dt><dd>HyperMesh, OptiStruct, HyperWorks 2022</dd></div>
+      </dl>
+      <h2>Three studies, one method</h2>
+      <div class="journey"><span>Manifold<br>thermal</span><span>Radiator<br>sequential</span><span class="on">Pipe support<br>fully coupled</span></div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Meshing">
+      <h3>Mesh first</h3>
+      <p>Clean geometry, mesh, and set materials per region.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Thermal">
+      <h3>Temperature field</h3>
+      <p>Steady state, from the hot inlets to the collector.</p>
+      <div class="legend"><span>cold</span><i></i><span>hot</span></div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Coupling">
+      <h3>Coupling the physics</h3>
+      <div class="couple"><div><b>Sequential</b><span>T → then stress</span></div><div><b>Fully coupled</b><span>T + stress together, RBE2 / RBE3</span></div></div>
+    </div>
+  </div>
+  <div class="step breakout" data-dim>
+    <div class="triptych">
+      <p class="kicker">In HyperMesh</p>
+      <h3 class="sc-title">The three models</h3>
+      <div class="tri">
+        <figure class="window"><div class="win-bar"><i></i><i></i><i></i><span>Manifold · thermal</span></div><img src="assets/img/fea-manifold.jpg" alt="HyperMesh model of the exhaust manifold" loading="lazy"></figure>
+        <figure class="window"><div class="win-bar"><i></i><i></i><i></i><span>Radiator · sequential</span></div><img src="assets/img/fea-radiator.jpg" alt="HyperMesh model of the finned radiator part with insulation components" loading="lazy"></figure>
+        <figure class="window"><div class="win-bar"><i></i><i></i><i></i><span>Pipe support · coupled</span></div><img src="assets/img/fea-pipe-support.jpg" alt="HyperMesh pipe support model with RBE connections" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Antenna control</span><span>State feedback</span><span>PID</span><span>RST</span><span>Antenna control</span><span>State feedback</span><span>PID</span><span>RST</span></div></div>
+
+<!-- ================================================================ 06 ANTENNA -->
+<section class="story" id="antenna" data-scene="antenna" data-name="Antenna control" data-no="07">
+  <div class="step intro" data-fx="step">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">07</div>
+      <p class="kicker">Control engineering · 4th year · solo</p>
+      <h2 class="title-xl" data-scramble>Pointing a dish</h2>
+      <p class="intro-sub">Modelling, discretising and controlling a parabolic antenna’s position with three different controllers.</p>
+      <ul class="chips"><li>MATLAB</li><li>Simulink</li><li>Pole placement</li><li>PID</li><li>RST</li></ul>
+      <div class="stats">
+        <div><b data-count="3">0</b><span>system order</span></div>
+        <div><b data-count="0.314" data-dec="3" data-suffix=" ms">0</b><span>sampling time</span></div>
+        <div><b data-count="0.7" data-dec="1">0</b><span>damping ζ</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Model">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>07 of 13</dd></div>
+        <div><dt>Year</dt><dd>4th year, multivariable control</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
+        <div><dt>Tools</dt><dd>MATLAB, Simulink, Control System Toolbox</dd></div>
+      </dl>
+      <h2>Pointing a parabolic antenna</h2>
+      <div class="flow">
+        <div><b>Amplifier</b><span>Ka 50, 0.5 ms</span></div>
+        <div><b>Motor</b><span>Km 11, 5 ms</span></div>
+        <div class="end"><b>1/p</b><span>integrator</span></div>
+      </div>
+      <div class="chipline"><span>3rd order, type 1</span><span>controllable 3/3</span><span>observable 3/3</span></div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Discretisation">
+      <h3>Going digital</h3>
+      <p><span class="num">Te ≈ 0.314 ms</span>, ZOH, F = e^(A·Te) by hand. Open loop: a ramp.</p>
+      <svg class="plot" data-plot="ramp" viewBox="0 0 320 120" role="img" aria-label="Open-loop step response rising as a ramp"></svg>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="State feedback">
+      <h3>Settles on target</h3>
+      <p>Pole placement + prefilter (N = 1.99). ~5% overshoot.</p>
+      <svg class="plot" data-plot="sf" viewBox="0 0 320 120" role="img" aria-label="Closed-loop step response settling at 1 with small overshoot"></svg>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="PID and RST">
+      <h3>Two more controllers</h3>
+      <div class="couple"><div><b>PID</b><span>pidtune, both domains</span></div><div><b>RST</b><span>Sylvester + Diophantine, written from scratch</span></div></div>
+      <p class="muted">First RST failed; I traced it to an ill-conditioned matrix and fixed it.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker alt" aria-hidden="true"><div><span>SAP S/4HANA</span><span>MM</span><span>PP</span><span>EAM</span><span>MRP</span><span>SAP S/4HANA</span><span>MM</span><span>PP</span><span>EAM</span><span>MRP</span></div></div>
+
+<!-- ================================================================ 07 SAP -->
+<section class="story" id="sap" data-scene="bike" data-name="SAP S/4HANA" data-no="08">
+  <div class="step intro" data-fx="bom">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">08</div>
+      <p class="kicker">ERP · 2026–2027 · solo</p>
+      <h2 class="title-xl" data-scramble>A bicycle in SAP</h2>
+      <p class="intro-sub">Procure-to-produce for one product: BOM, purchasing, production versions, MRP and maintenance.</p>
+      <ul class="chips"><li>S/4HANA</li><li>MM</li><li>PP</li><li>EAM</li><li>MRP</li></ul>
+      <div class="stats">
+        <div><b data-count="10">0</b><span>articles</span></div>
+        <div><b data-count="6">0</b><span>suppliers</span></div>
+        <div><b data-count="8">0</b><span>purchase orders</span></div>
+        <div><b data-count="3">0</b><span>BOM levels</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Bill of materials">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>08 of 13</dd></div>
+        <div><dt>Year</dt><dd>2026–2027, ERP course</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
+        <div><dt>Tools</dt><dd>SAP S/4HANA: MM, PP, EAM</dd></div>
+      </dl>
+      <h2>Making a bicycle in SAP</h2>
+      <div class="bom">
+        <p><b>Bicyclette complète</b> <span>PF, sells at 460</span></p>
+        <ul>
+          <li>Cadre, Transmission, Direction, Système de freinage <span>MP</span></li>
+          <li><b>Roue</b> <span>SF</span>
+            <ul><li>Jante, Pneu, Chambre à air, Moyeu <span>MP</span></li></ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Master data">
+      <h3>Coded to a standard</h3>
+      <div class="code-anat"><span>M1</span><span>26</span><span>20</span><span>CAD</span><span>01</span></div>
+      <div class="code-lbl"><span>class</span><span>year</span><span>group</span><span>item</span><span>type</span></div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel wide" data-label="Purchasing (MM)">
+      <h3>Eight purchase orders</h3>
+      <p>Plant LY00. All received, all invoiced.</p>
+      <div class="window"><div class="win-bar"><i></i><i></i><i></i><span>Article master</span></div><img src="assets/img/sap-items.jpg" alt="Article master table with codes, types, suppliers and prices" loading="lazy"></div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Planning (PP) and EAM">
+      <h3>MRP run</h3>
+      <p>Production versions VM1 (wheel) and VM2 (bike) consistent. EAM maintenance orders.</p>
+      <div class="mrp">
+        <div><b data-count="10">0</b><span>items planned</span></div>
+        <div><b data-count="2">0</b><span>planned orders updated</span></div>
+        <div><b data-count="2">0</b><span>exceptions to review</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Defect classification</span><span>scikit-learn</span><span>XGBoost</span><span>Macro F1</span><span>Defect classification</span><span>scikit-learn</span><span>XGBoost</span><span>Macro F1</span></div></div>
+
+<!-- ================================================================ 08 ML -->
+<section class="story" id="ml" data-scene="ml" data-name="Defect classification" data-no="09">
+  <div class="step intro" data-fx="matrix">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">09</div>
+      <p class="kicker">Machine learning · 4th year · solo</p>
+      <h2 class="title-xl" data-scramble>Finding defects</h2>
+      <p class="intro-sub">Classifying five kinds of manufacturing defect from process data, measured the right way.</p>
+      <ul class="chips"><li>Python</li><li>scikit-learn</li><li>XGBoost</li><li>GridSearchCV</li><li>pandas</li></ul>
+      <div class="stats">
+        <div><b data-count="20000">0</b><span>inspected parts</span></div>
+        <div><b data-count="20">0</b><span>process variables</span></div>
+        <div><b data-count="5">0</b><span>classes</span></div>
+        <div><b data-count="7">0</b><span>models compared</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Data">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>09 of 13</dd></div>
+        <div><dt>Year</dt><dd>4th year, Machine Learning 1</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
+        <div><dt>Tools</dt><dd>Python, scikit-learn, XGBoost, pandas</dd></div>
+      </dl>
+      <h2>Finding defects in production data</h2>
+      <p>Five classes, heavily imbalanced:</p>
+      <div class="classbar" aria-label="Class balance: about 60 percent OK, 15 scratch, 10 deformation, 9 inclusion, 6 porosity">
+        <i style="--w:60%;--c:#35d39a">OK</i><i style="--w:15%;--c:#ffc247">scr.</i><i style="--w:10%;--c:#4d7cff">def.</i><i style="--w:9%;--c:#b07bff">inc.</i><i style="--w:6%;--c:#ff5a3c">por.</i>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Pipeline">
+      <h3>A pipeline that does not cheat</h3>
+      <ol class="seq"><li>explore</li><li>clean</li><li>scale on train only</li><li>7 models</li><li>GridSearchCV 5-fold</li></ol>
+      <div class="chipline"><span>LogReg</span><span>Tree</span><span>RF</span><span>XGBoost</span><span>MLP</span><span>AdaBoost</span><span>NB</span></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="panel" data-label="Evaluation">
+      <h3>Measured the right way</h3>
+      <p>Always saying “OK” scores 60% accuracy. Macro F1 doesn’t fall for it.</p>
+      <div class="cm" data-cm aria-label="Five by five confusion matrix, bright diagonal"></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker alt" aria-hidden="true"><div><span>Welding positioner</span><span>SolidWorks</span><span>Manual design</span><span>ESPRIT lab</span><span>Welding positioner</span><span>SolidWorks</span><span>Manual design</span><span>ESPRIT lab</span></div></div>
+
+<!-- ================================================================ 09 JIG -->
+<section class="story" id="jig" data-scene="jig" data-name="Welding positioner" data-no="10">
+  <div class="step intro" data-fx="sparks">
+    <canvas class="fxbg" aria-hidden="true"></canvas>
+    <div class="intro-in">
+      <div class="sheetno" aria-hidden="true">10</div>
+      <p class="kicker">Mechanical design · team</p>
+      <h2 class="title-xl" data-scramble>Welding positioner</h2>
+      <p class="intro-sub">Designed and built for ESPRIT’s welding lab, on a student budget.</p>
+      <ul class="chips"><li>SolidWorks</li><li>Manual mechanism</li><li>Toggle clamps</li></ul>
+      <div class="stats">
+        <div><b data-count="0">0</b><span>motors</span></div>
+        <div><b data-count="1">0</b><span>handwheel</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Brief">
+      <dl class="tblock">
+        <div><dt>Sheet</dt><dd>10 of 13</dd></div>
+        <div><dt>Context</dt><dd>CAD project for ESPRIT’s welding lab</dd></div>
+        <div><dt>Team</dt><dd>Team project</dd></div>
+        <div><dt>Tools</dt><dd>SolidWorks</dd></div>
+      </dl>
+      <h2>Manual on purpose</h2>
+      <p>Commercial ones are motorised and expensive. Ours isn’t.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Clamping">
+      <h3>Hold the part</h3>
+      <p>Toggle clamps: both hands free for the torch.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="panel" data-label="Positioning">
+      <h3>Turn it, lock it</h3>
+      <p>Handwheel to rotate, lock pin to hold.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 10–12 COMPACT -->
+<section class="compact" id="more">
+  <p class="kicker">Sheets 11 to 13</p>
+  <h2>Embedded and robotics</h2>
+  <div class="minis">
+    <article class="mini">
+      <svg viewBox="0 0 200 110" aria-hidden="true"><rect x="70" y="25" width="60" height="60" rx="4" class="pcb"/><rect x="88" y="43" width="24" height="24" class="chip"/><g class="bus"><path d="M70 40H20"/><path d="M70 70H20"/><path d="M130 40h50"/><path d="M130 70h50"/><path d="M100 25V5"/></g><g class="lbl"><text x="20" y="36">UART</text><text x="20" y="66">PWM</text><text x="134" y="36">I2C</text><text x="134" y="66">SPI</text><text x="104" y="10">ADC</text></g></svg>
+      <p class="mini-sheet">Sheet 11 of 13, solo</p>
+      <h3>Multi-protocol control on an STM32</h3>
+      <p>Nucleo-F401: motors from a PC, sensors on a screen. STM32CubeIDE, HAL.</p>
+    </article>
+    <article class="mini">
+      <svg viewBox="0 0 200 110" aria-hidden="true"><rect x="40" y="20" width="120" height="70" rx="4" class="pcb"/><rect x="85" y="35" width="30" height="30" class="chip"/><g class="leds"><circle cx="58" cy="80" r="4"/><circle cx="70" cy="80" r="4"/><circle cx="82" cy="80" r="4"/><circle cx="94" cy="80" r="4"/><circle cx="106" cy="80" r="4"/><circle cx="118" cy="80" r="4"/><circle cx="130" cy="80" r="4"/><circle cx="142" cy="80" r="4"/></g></svg>
+      <p class="mini-sheet">Sheet 12 of 13, solo</p>
+      <h3>Tilt sensing in VHDL on an FPGA</h3>
+      <p>DE0-Nano, Quartus II: accelerometer to LED tilt patterns and UART.</p>
+    </article>
+    <article class="mini">
+      <svg viewBox="0 0 200 110" aria-hidden="true"><path d="M30 95h140" class="ground"/><g class="arm"><path d="M50 95 L85 58 L120 48 L140 28"/><circle cx="50" cy="95" r="5"/><circle cx="85" cy="58" r="5"/><circle cx="120" cy="48" r="5"/><circle cx="140" cy="28" r="3" class="tip"/></g><path d="M140 28 C120 30 95 40 80 70" class="trail"/></svg>
+      <p class="mini-sheet">Sheet 13 of 13, exam</p>
+      <h3>Robot kinematics</h3>
+      <p>Rotation matrices, then a 3-DOF arm: DH, forward and inverse kinematics, trajectories.</p>
+    </article>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <p class="kicker">Toolbox</p>
+  <h2>What I work with</h2>
+  <div class="skill-grid">
+    <div><h3>Mechanical design and simulation</h3><p>SolidWorks, HyperMesh, OptiStruct, 3D printing, mechanism sizing</p></div>
+    <div><h3>Embedded and electronics</h3><p>ESP32, Arduino, STM32 (HAL), VHDL on FPGA, Proteus, sensors and motor drivers</p></div>
+    <div><h3>Control and signals</h3><p>MATLAB, Simulink, state feedback, PID, RST, Python signal processing</p></div>
+    <div><h3>Industrial automation and IT</h3><p>TIA Portal, S7-1200, Ladder, HMI, Factory I/O, MES, SAP S/4HANA</p></div>
+    <div><h3>IoT and software</h3><p>MQTT, Node-RED, Angular, TypeScript, REST APIs, scikit-learn</p></div>
+  </div>
+</section>
+
+<footer class="contact" id="contact">
+  <canvas class="fxbg" data-fx="net" aria-hidden="true"></canvas>
+  <div class="contact-in">
+    <p class="kicker">Contact</p>
+    <h2 data-scramble>Let’s build something</h2>
+    <p>I’m looking for engineering roles and internships in robotics, embedded systems, simulation and industrial automation.</p>
+    <ul class="links">
+      <li><a href="mailto:oussema.mekki.eng@gmail.com">oussema.mekki.eng@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/oussema-mekki-0042053a9/" rel="me">LinkedIn</a></li>
+      <!-- Put your GitHub profile URL in href below -->
+      <li><a href="https://github.com/oussemamekki01" data-label="GitHub">github.com/oussemamekki01</a></li>
+    </ul>
+    <p class="fine">3D models built in Blender, rendered live with Three.js.</p>
+  </div>
+</footer>
+
+</main>
+
+<script type="module" src="js/sound.js?v=5"></script>
+<script type="module" src="js/fx.js?v=5"></script>
+<script type="module" src="js/main.js?v=5"></script>
+</body>
+</html>
